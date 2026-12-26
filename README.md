@@ -72,3 +72,16 @@ tests/            # 单元测试（不依赖网络）
 ## License
 
 [MIT](LICENSE)
+
+## 开源与验证
+
+### 本地复现
+
+- `pip install httpx`
+- `PYTHONPATH=src python -m unittest discover -s tests -v`
+
+持续集成配置见本仓库 Actions 页。
+
+### 适用边界
+
+依赖公开网页与接口获取视频信息与字幕，线上功能会受上游接口与网络环境影响；单测覆盖本地解析与契约部分。
